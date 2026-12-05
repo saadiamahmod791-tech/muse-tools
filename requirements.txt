@@ -1,0 +1,5 @@
+fal-client
+google-genai
+moviepy
+pillow
+requests
