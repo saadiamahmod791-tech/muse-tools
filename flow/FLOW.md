@@ -15,11 +15,34 @@ because its free allowance refreshes every day.
   a day**. This is the free workhorse.
 - **Gemini Omni Flash 1.2: 1 credit/second at 360p, 3/second at 720p**,
   clips up to 10 seconds (a 10s 720p clip = 30 credits).
-- **Veo 3.1 Fast (20 credits) retired on 5 December 2026. Veo 3.1 Quality
-  costs 100 credits — out of reach on the free 50.**
+- **Veo 3.1 Fast (20 credits) retired on 7 December 2026**, together
+  with Veo 3.1 Quality and Omni Flash 1.1 (shown in Flow's own model
+  picker; web articles said Dec 5). After that, Flow has two video
+  models: Veo 3.1 Lite and Omni Flash 1.2. Veo 3.1 Quality costs 100
+  credits — out of reach on the free 50.
 - **Peak hours (~2–5 PM UTC): free accounts may be blocked from video
   generation entirely.** Generate in the morning (Cairo time) instead.
 - No video extension or upscaling on the free tier; clips stay 720p.
+
+## Multiple accounts + choosing the model (verified Dec 2026)
+
+- **Every Google account gets its own 50 credits/day.** Rotate accounts
+  to multiply the daily allowance — with 4 accounts that is ~200
+  credits/day. Each account needs its own browser sign-in.
+- **Pick the model per clip to maximise output (720p):**
+
+  | Model | Cost per clip | Clips/day, 1 account | Clips/day, 4 accounts |
+  |---|---|---|---|
+  | Veo 3.1 Lite (4/6/8 s) | 10 credits | 5 | 20 |
+  | Omni Flash 1.2 (10 s) | 30 credits (3/s) | 1 (+20 left) | 4 (+20 left each) |
+  | Omni Flash 1.2 (8 s) | 24 credits (3/s) | 2 | 8 |
+
+- **Rule of thumb:** Veo Lite for ordinary scenes (volume), Omni 1.2
+  only for scenes that need the full 10 seconds or its native audio.
+  Never ask either model to render Arabic text — it garbles it; add
+  Arabic captions afterwards (see `montage/edit_video.py`).
+- The 20 leftover credits per account on an Omni day can still make a
+  6-second 720p Omni clip (18 credits).
 
 ## Free images inside Flow (no Google AI plan)
 

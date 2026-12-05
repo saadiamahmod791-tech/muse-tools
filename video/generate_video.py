@@ -15,7 +15,7 @@ Examples:
     python generate_video.py --image scene7.png --prompt "The mother turns her head slowly and speaks, warm living room, fixed camera, no camera movement" --duration 5 --aspect 9:16 --no-audio
 
     # Seedance 1.0 Pro, fixed camera (best for the cartoon scene - the camera
-    # literally does not move), 720p, 5s - about $0.32
+    # literally does not move), 720p, 5s - about $0.27
     python generate_video.py --image scene7.png --prompt "The mother turns her head slowly and speaks, warm living room" --model seedance-1-pro --duration 5 --aspect 9:16 --resolution 720p --fixed-camera
 
     # Same, but ask for the price only
@@ -43,9 +43,9 @@ Models (verified 2026-12-05):
         text-to-video:  fal-ai/bytedance/seedance/v1/pro/text-to-video
         (text endpoint follows fal.ai's documented Lite pattern; not
         re-verified on the Pro docs page - image-to-video is the verified one)
-        Billed per video token: $3.00 per 1M tokens.
+        Billed per video token: $2.50 per 1M tokens (verified live Dec 5, 2026).
         tokens = width x height x 24fps x seconds / 1024
-        => 720p 5s = ~$0.32, 720p 10s = ~$0.65, 1080p 5s = ~$0.74, 1080p 10s = ~$1.46
+        => 720p 5s = ~$0.27, 720p 10s = ~$0.54, 1080p 5s = ~$0.61, 1080p 10s = ~$1.22
         Durations 2-12 s. Has a real --fixed-camera switch (Scene 7 needs it).
         Native audio is baked in (no silent switch) - replace the audio track
         in montage/edit_video.py when you need clean Arabic voiceover.
@@ -60,12 +60,13 @@ Models (verified 2026-12-05):
         Durations 4-30 s. Also has reference-to-video (up to 50 references).
     Kling 4.0 is NOT included: fal.ai says its API access is "coming soon".
 
-FREE ROUTES for these models: there is no permanent free tier on fal.ai -
-the only free money is the one-time signup credit (amount not published by
-fal.ai; third-party reports $5-$20, usually ~$10). That buys, for example,
-~30 Seedance 1.0 Pro clips at 720p/5s. See ../README.md and
-../seedance/SEEDANCE.md for the full free-routes picture (Flow, Vids,
-YouTube Shorts, Dreamina/Jimeng/Dola).
+FREE ROUTES for these models: there is NO free money on fal.ai anymore -
+verified Dec 5, 2026: a new account has $0.00 balance and no signup credit;
+the API refuses with 403 'Exhausted balance' until you top up ($10 minimum).
+The website's 2 free video generations/day cover selected models only
+(Grok Imagine) - NOT Seedance/Kling. See ../README.md and
+../seedance/SEEDANCE.md for the full free-routes picture (Flow, Grok
+Imagine, Vids, YouTube Shorts, Dreamina/Jimeng/Dola).
 
 Arabic text rule: NEVER ask a video model to render Arabic text - it garbles
 it. Generate the video without text, then add Arabic captions with
@@ -112,7 +113,7 @@ MODELS = {
         "image_to_video": "fal-ai/bytedance/seedance/v1/pro/image-to-video",
         "text_to_video": "fal-ai/bytedance/seedance/v1/pro/text-to-video",
         "pricing": "tokens",
-        "price_per_million_tokens": 3.00,
+        "price_per_million_tokens": 2.50,
         "durations": list(range(2, 13)),
         "aspects": ["21:9", "16:9", "4:3", "1:1", "3:4", "9:16"],
     },

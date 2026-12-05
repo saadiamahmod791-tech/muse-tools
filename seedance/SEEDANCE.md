@@ -12,7 +12,7 @@ Use `../video/generate_video.py --model seedance-1-pro` (or `seedance-2.5`).
 
 | Model | fal.ai endpoint ID | Price |
 |---|---|---|
-| Seedance 1.0 Pro | `fal-ai/bytedance/seedance/v1/pro/image-to-video` | ~$0.74 per 1080p 5s clip ($3.00 / 1M tokens); 720p 5s ≈ $0.32 |
+| Seedance 1.0 Pro | `fal-ai/bytedance/seedance/v1/pro/image-to-video` | ~$0.61 per 1080p 5s clip ($2.50 / 1M tokens, verified live Dec 5, 2026); 720p 5s ≈ $0.27 |
 | Seedance 2.5 | `bytedance/seedance-2.5/image-to-video` | $0.473/s at 720p, $1.164/s at 1080p (fal.ai's own quotes, Nov 2026) |
 | Seedance 2.0 | `bytedance/seedance-2.0/image-to-video` | ~$0.30/s at 720p (third-party refs only) |
 
@@ -27,16 +27,26 @@ Use `../video/generate_video.py --model seedance-1-pro` (or `seedance-2.5`).
 - Seedance 1.0 **Lite is DEPRECATED** on fal.ai (redirects to Pro Fast,
   price changes) — deliberately NOT in the script.
 - fal.ai is the most expensive Seedance reseller (about 2× ByteDance's own
-  BytePlus rate). It is in this toolkit because it is the only route with a
-  verified endpoint + a free signup credit, not because it is cheapest.
+  BytePlus rate). It is in this toolkit because it has a verified endpoint
+  and the best quality for the cartoon scene — NOT because it is free:
+  there is no free Seedance route anymore (verified Dec 5, 2026).
 
-### Free money on fal.ai
+### Free money on fal.ai — none (verified Dec 5, 2026)
 
-Same as for Kling: the one-time signup credit (amount not published by
-fal.ai; reports $5–$20, usually ~$10) works on Seedance too. At 720p/5s
-that is roughly **30 Seedance 1.0 Pro clips** or **~20 Seedance 2.5 clips**
-from one signup credit. After that, everything is pay-per-use. There is
-no permanent free tier and no daily refresh.
+**There is no signup credit.** A brand-new fal.ai account (created Dec 5,
+2026) shows **$0.00 balance, no promo credit, nothing to claim** — the
+billing page says "You're out of credits. Only free generations run until
+you add credits." The API refuses Seedance with 403 "User is locked.
+Exhausted balance" until the account is topped up (**minimum $10**, by
+card, no card on file).
+
+What the account DOES have is **2 free video generations + 12 free images
+per day** on the fal.ai website (refreshes daily, selected models only).
+Seedance 1.0 Pro is **NOT** among them — its page shows only "Add credits
+to run" (verified Dec 5, 2026). The only free image-to-video model on the
+site is **Grok Imagine Video 1.5 Lite** — see `../fal-ai/GROK_FREE.md`.
+Kling 4.0/2.1, Wan 2.6, LTX 2.5 Fast, LTX 13B and FLUX Schnell were all
+checked the same day: none is free-eligible either.
 
 ## 2. ByteDance's own apps — daily free credits, but read the caveats
 
@@ -74,9 +84,11 @@ Useful to know for paid use; not a free route.
 
 1. **Google Flow** — 50 free Veo credits/day, no watermark, no card. The
    only daily-refreshing free video in this toolkit.
-2. **fal.ai signup credit** — one-time ~$10, spend it on Seedance 1.0 Pro
-   at 720p ($0.32 per 5s clip) for the cartoon scene / talking character
-   tests.
+2. **Grok Imagine on fal.ai's website** — 2 free videos/day, no card.
+   6-second image-to-video clips (see `../fal-ai/GROK_FREE.md`).
+3. **fal.ai — paid only now.** No signup credit (verified Dec 5, 2026).
+   If you ever top up ($10 minimum), Seedance 1.0 Pro at 720p ($0.27 per
+   5s clip) is the pick for the cartoon scene / talking-character tests.
 3. **Dreamina/Dola** — only to test whether the apps open from Egypt and
    what the real daily allowance is; never publish a watermarked clip.
 

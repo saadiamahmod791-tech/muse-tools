@@ -18,12 +18,13 @@
 
 | الشيء | أين | المجاني يعطي | حدوده |
 |---|---|---|---|
-| صور Nano Banana (خلفيات) | مفتاح Gemini API مجاني من Google AI Studio | مفتاح مجاني بدون بطاقة؛ حصة الصور تظهر في صفحة الحصص بـ AI Studio (تقارير متضاربة ٥٠–١٠٠٠ صورة/يوم لأن جوجل تغيّرها) | Nano Banana Pro مدفوع فقط عبر الـAPI. كل الصور تحمل علامة SynthID غير مرئية |
-| فيديو Veo (قصير) | Google Flow (موقع، يدويًا) | **٥٠ كريدت كل يوم** = ٥ مقاطع Veo 3.1 Lite (٨ ثوانٍ، 720p) | لا API، لا ترحيل للكريدت، وقد يُحجب وقت الذروة (٢–٥ عصرًا بتوقيت UTC). Fast انتهى ٥ ديسمبر ٢٠٢٦ |
+| صور Nano Banana (خلفيات) | مفتاح Gemini API مجاني من Google AI Studio | مفتاح مجاني بدون بطاقة؛ حصة الصور تظهر في صفحة الحصص بـ AI Studio (تقارير متضاربة ٥٠–١٠٠٠ صورة/يوم لأن جوجل تغيّرها) — **تحقق ٥ ديسمبر ٢٠٢٦: مشروع جديد حصل على حصة ٠ عبر الـAPI** (خطأ 429)، فالصور عبر الـAPI قد لا تعمل إطلاقًا من مشروع جديد؛ البدائل: Runway أو تطبيق Gemini / موقع AI Studio | Nano Banana Pro مدفوع فقط عبر الـAPI. كل الصور تحمل علامة SynthID غير مرئية |
+| فيديو Veo (قصير) | Google Flow (موقع، يدويًا) | **٥٠ كريدت كل يوم لكل حساب جوجل** = ٥ مقاطع Veo 3.1 Lite (٨ ثوانٍ، 720p) — ويمكن تدوير عدة حسابات (انظر `flow/FLOW.md`) | لا API، لا ترحيل للكريدت، وقد يُحجب وقت الذروة (٢–٥ عصرًا بتوقيت UTC). Fast وQuality وOmni 1.1 يتوقفون ٧ ديسمبر ٢٠٢٦ (حسب واجهة Flow نفسها) — ويبقى Lite وOmni 1.2 |
 | فيديو Veo عبر API | مفتاح Gemini API | **لا يوجد مجاني إطلاقًا** — كل الموديلات مدفوعة، والمفتاح المجاني يُرفَض | Lite ٠٫٠٥ دولار/ثانية، Fast ٠٫١٠، Standard ٠٫٤٠ (انظر `gemini/VEO.md`) |
-| فيديو Seedance | fal.ai (رصيد التسجيل لمرة واحدة) | رصيد تسجيل (~١٠ دولار غالبًا) = ~٣٠ مقطع Seedance 1.0 Pro بـ720p/٥ ثوانٍ | بعدها مدفوع. لا خطة مجانية دائمة (انظر `seedance/SEEDANCE.md`) |
+| فيديو Seedance | fal.ai (مدفوع) | **لا يوجد رصيد تسجيل** — تم التحقق ٥ ديسمبر ٢٠٢٦: حساب جديد رصيده ٠٫٠٠ دولار ولا كريدت مجاني؛ أقل شحن ١٠ دولار بالبطاقة | مدفوع بالكامل عبر الـAPI؛ التوليد المجاني اليومي على موقع fal.ai (٢ فيديو/يوم) لا يشمل Seedance (انظر `seedance/SEEDANCE.md` و`fal-ai/GROK_FREE.md`) |
+| فيديو مجاني يومي (Grok Imagine) | موقع fal.ai (يدويًا) | **٢ فيديو مجاني كل يوم** (يتجدد) — Grok Imagine Video 1.5 Lite، ٦ ثوانٍ، 720p | موديل واحد فقط هو المجاني؛ Seedance وKling وWan وLTX ليست مجانية (انظر `fal-ai/GROK_FREE.md`) |
 | فيديو Seedance | تطبيقات بايت دانس (Dreamina / Jimeng / Dola) | كريدت يومي مجاني حسب التقارير (Dreamina ~١٢٠/يوم) | الأرقام غير منشورة رسميًا، والمقاطع المجانية عليها **علامة مائية**، والتوفر في مصر غير مؤكد — لا تنشر منها |
-| فيديو Kling + مزامنة شفاه | fal.ai (مدفوع لكل استخدام) | رصيد تسجيل لمرة واحدة (المبلغ غير منشور رسميًا؛ تقارير ٥–٢٠ دولار، غالبًا ١٠) | بعدها كل شيء مدفوع. لا توجد خطة مجانية دائمة |
+| فيديو Kling + مزامنة شفاه | fal.ai (مدفوع لكل استخدام) | **لا يوجد رصيد تسجيل** (تم التحقق ٥ ديسمبر ٢٠٢٦) — الرصيد ٠٫٠٠ دولار؛ أقل شحن ١٠ دولار | كل شيء مدفوع. لا توجد خطة مجانية دائمة |
 | صور Runway | Runway (متصل بالفعل) | ٤٨٠ كريدت متبقية في الخطة المجانية — صور فقط | الفيديو مقفول بالخطة المدفوعة |
 | مونتاج (قص/دمج/نص/صوت) | ffmpeg + MoviePy على جهازك | مجاني للأبد، بدون مفاتيح | يحتاج وقت معالجة على CPU فقط |
 
@@ -31,14 +32,15 @@
 
 | الأداة | ماذا تفعل | التكلفة |
 |---|---|---|
-| `video/generate_video.py` | تحويل صورة إلى فيديو / نص إلى فيديو عبر fal.ai (Kling 2.6 Pro افتراضيًا، ٥ أو ١٠ ثوانٍ، 9:16) — يطبع السعر قبل التشغيل. يدعم أيضًا Seedance 1.0 Pro و2.5 (مع `--fixed-camera` لتثبيت الكاميرا) | Kling: ٠٫٠٧ دولار/ثانية صامت، ٠٫١٤ بالصوت (٥ ثوانٍ بالصوت = ٠٫٧٠ دولار). Seedance 1.0 Pro: 720p/٥ ثوانٍ ≈ ٠٫٣٢ دولار |
+| `video/generate_video.py` | تحويل صورة إلى فيديو / نص إلى فيديو عبر fal.ai (Kling 2.6 Pro افتراضيًا، ٥ أو ١٠ ثوانٍ، 9:16) — يطبع السعر قبل التشغيل. يدعم أيضًا Seedance 1.0 Pro و2.5 (مع `--fixed-camera` لتثبيت الكاميرا) | Kling: ٠٫٠٧ دولار/ثانية صامت، ٠٫١٤ بالصوت (٥ ثوانٍ بالصوت = ٠٫٧٠ دولار). Seedance 1.0 Pro: 720p/٥ ثوانٍ ≈ ٠٫٢٧ دولار |
 | `gemini/VEO.md` | ملاحظة: موديلات Veo 3.1 في الـAPI وأسعارها، ولماذا لا يوجد مجاني، وأين Veo مجاني فعلًا (Flow / Vids / Shorts) | — |
 | `seedance/SEEDANCE.md` | ملاحظة: كل الطرق المجانية لـSeedance — fal.ai الموثّق وتطبيقات بايت دانس غير المؤكدة والعلامة المائية | — |
 | `video/lipsync.py` | مزامنة شفاه فيديو مع تعليق صوتي عربي (LatentSync) | حوالي ٠٫٢٠ دولار للمقطع حتى ٤٠ ثانية |
 | `video/LIPSYNC.md` | شرح مسار الشخصية المتكلمة + بدائل الصورة-إلى-كلام | — |
 | `gemini/generate_image.py` | توليد/تعديل صور Nano Banana بمفتاح Gemini المجاني | مجاني ضمن الحصة؛ Pro مدفوع فقط |
 | `montage/edit_video.py` | قص، دمج مع تلاشي، نص عربي (Pillow+raqm)، مزج صوت، تحويل إلى 1080×1920 | مجاني |
-| `flow/FLOW.md` | دليل Google Flow اليدوي (٥٠ كريدت/يوم) | مجاني |
+| `flow/FLOW.md` | دليل Google Flow اليدوي (٥٠ كريدت/يوم لكل حساب، تدوير الحسابات، خلط الموديلات) | مجاني |
+| `fal-ai/GROK_FREE.md` | دليل توليد الفيديو المجاني اليومي على موقع fal.ai (Grok Imagine 1.5 Lite) — مشهد ٧ اتعمل بيه ببلاش | مجاني (٢ فيديو/يوم) |
 | `requirements.txt` | `fal-client`, `google-genai`, `moviepy`, `pillow`, `requests` | — |
 
 ## ٣. التثبيت
@@ -90,14 +92,16 @@ export GEMINI_API_KEY="..." # من https://aistudio.google.com/app/apikey
 5. **لا دعم ولا ثبات:** لا أحد يصلحها عندما تتعطل.
 
 البديل الشرعي يعطي نفس الشيء تقريبًا وبدون أي من هذا: مفتاح Gemini
-الخاص بك مجاني (دقيقتان للإنشاء)، وFlow يعطي ٥٠ كريدت فيديو كل يوم،
-وfal.ai يعطي رصيد تسجيل للتجربة. كلها من حساباتك أنت، وتحت سيطرتك.
+الخاص بك مجاني (دقيقتان للإنشاء)، وFlow يعطي ٥٠ كريدت فيديو كل يوم لكل
+حساب جوجل، وموقع fal.ai يعطي ٢ فيديو مجاني كل يوم. كلها من حساباتك أنت،
+وتحت سيطرتك.
 
 ## ٧. Veo وSeedance وGemini — الطرق المجانية بالتفصيل (أضيف ٥ ديسمبر ٢٠٢٦)
 
 محمد سأل عن هذه الأدوات الثلاثة تحديدًا. الخلاصة: **الفيديو المجاني
-الحقيقي موجود في Flow فقط** — أما Gemini API فلا فيديو مجاني فيه إطلاقًا،
-وSeedance المجاني الحقيقي هو رصيد تسجيل fal.ai لمرة واحدة.
+الحقيقي موجود في مكانين: Flow (٥٠ كريدت/يوم لكل حساب) وموقع fal.ai (٢
+فيديو مجاني/يوم بـGrok Imagine)** — أما Gemini API فلا فيديو مجاني فيه
+إطلاقًا، وSeedance نفسه لا يوجد له أي طريق مجاني الآن.
 
 ### Veo — أين هو مجاني فعلًا؟
 
@@ -118,7 +122,7 @@ Standard ‏`veo-3.1-generate-preview`‏ ٠٫٤٠. كلها نماذج Preview 
 
 | الطريق | مجاني؟ | التفاصيل |
 |---|---|---|
-| **fal.ai (رصيد التسجيل)** | ✅ لمرة واحدة | ~١٠ دولار عند التسجيل تشتري ~٣٠ مقطع Seedance 1.0 Pro بـ720p/٥ ثوانٍ (٠٫٣٢ دولار للمقطع). السكربت: `video/generate_video.py --model seedance-1-pro`. لا خطة مجانية دائمة |
+| **fal.ai** | ❌ لا مجاني | **تم التحقق ٥ ديسمبر ٢٠٢٦: لا يوجد رصيد تسجيل** — حساب جديد رصيده ٠٫٠٠ دولار، ولا كريدت ترويجي. الـAPI يرفض بـ403 "Exhausted balance" بدون رصيد. أقل شحن ١٠ دولار بالبطاقة. التوليد المجاني اليومي على الموقع (٢ فيديو/يوم) لا يشمل Seedance — الموديل المجاني الوحيد لتحويل الصورة إلى فيديو هو Grok Imagine (انظر `fal-ai/GROK_FREE.md`). السكربت: `video/generate_video.py --model seedance-1-pro` (يحتاج رصيدًا مدفوعًا، 720p/٥ ثوانٍ ≈ ٠٫٢٧ دولار بالسعر الحي ٢٫٥٠ دولار/مليون رمز) |
 | **Dreamina** | ⚠️ تقارير فقط | ~١٢٠ كريدت مجاني/يوم حسب التقارير؛ مقطع 2.5 يكلف ~٣٧ كريدت/ثانية فلا يكفي اليوم الواحد لمقطع كامل |
 | **Jimeng / Doubao** | ⚠️ تقارير فقط | كريدت دخول يومي (~٨٠–١٠٠) أو ~٥ توليدات/يوم حسب التقارير — لكنها **صينية فقط** والمقاطع المجانية **عليها علامة مائية** |
 | **Dola** | ⚠️ تقارير فقط | تطبيق بايت دانس العالمي المجاني؛ ~مقطع ١٠ ثوانٍ/يوم حسب التقارير. غير متاح في أمريكا/كندا/الهند |
@@ -131,6 +135,10 @@ Standard ‏`veo-3.1-generate-preview`‏ ٠٫٤٠. كلها نماذج Preview 
 
 - **مجاني:** النصوص (Gemini Flash: ١٥ طلب/دقيقة، ١٥٠٠/يوم) + صور
   Nano Banana (الحصة تظهر في AI Studio؛ Pro مدفوع فقط).
+- **ملحوظة تم التحقق منها ٥ ديسمبر ٢٠٢٦:** مشروع جديد في AI Studio قد
+  يحصل على حصة صور ٠ عبر الـAPI (خطأ 429 وحد ٠) — فصور Nano Banana عبر
+  الـAPI قد لا تعمل إطلاقًا من مشروع جديد؛ البدائل المجانية: Runway
+  (٤٨٠ كريدت) أو Nano Banana داخل تطبيق Gemini / موقع AI Studio.
 - **ليس مجانيًا:** أي توليد فيديو عبر الـAPI — لا Veo ولا Gemini Omni
   (صفحة حدود جوجل الرسمية تكتب Free = ‏"Not supported"‏ لـOmni Flash).
   الفيديو المجاني من جوجل موجود في Flow وVids وShorts فقط، وليس في الـAPI.
@@ -180,12 +188,13 @@ subscriptions, no shared or leaked keys.
 
 | What | Where | Free gives | Limits |
 |---|---|---|---|
-| Nano Banana images (backgrounds) | Free Gemini API key from Google AI Studio | Free key, no card; image quota shown in AI Studio (reports vary 50–1,000/day, Google changes it) | Nano Banana Pro is paid-only via API. Images carry an invisible SynthID mark |
-| Veo video (short) | Google Flow (website, manual) | **50 credits/day** = 5 Veo 3.1 Lite clips (8s, 720p) | No API, no rollover, may be blocked at peak hours (2–5 PM UTC). Fast retired Dec 5, 2026 |
+| Nano Banana images (backgrounds) | Free Gemini API key from Google AI Studio | Free key, no card; image quota shown in AI Studio (reports vary 50–1,000/day, Google changes it) — **verified Dec 5, 2026: a new project got 0 image quota via API** (429), so API images may not work at all from a new project; alternatives: Runway or the Gemini app / AI Studio web UI | Nano Banana Pro is paid-only via API. Images carry an invisible SynthID mark |
+| Veo video (short) | Google Flow (website, manual) | **50 credits/day per Google account** = 5 Veo 3.1 Lite clips (8s, 720p) — accounts can be rotated (see `flow/FLOW.md`) | No API, no rollover, may be blocked at peak hours (2–5 PM UTC). Fast, Quality and Omni 1.1 retire Dec 7, 2026 (per Flow's own UI) — Lite and Omni 1.2 stay |
 | Veo via API | Gemini API key | **No free tier at all** — all models paid, free keys rejected | Lite $0.05/s, Fast $0.10/s, Standard $0.40/s (see `gemini/VEO.md`) |
-| Seedance video | fal.ai (one-time signup credit) | Signup credit (~$10 usually) = ~30 Seedance 1.0 Pro clips at 720p/5s | Paid after that. No permanent free tier (see `seedance/SEEDANCE.md`) |
+| Seedance video | fal.ai (paid) | **No signup credit** — verified Dec 5, 2026: a new account has $0.00 balance and no free credit. Minimum top-up $10 by card | Fully paid via API; the website's daily free generations (2 videos/day) do not include Seedance (see `seedance/SEEDANCE.md` and `fal-ai/GROK_FREE.md`) |
+| Free daily video (Grok Imagine) | fal.ai website (manual) | **2 free videos/day** (refreshes) — Grok Imagine Video 1.5 Lite, 6 s, 720p | Only that one model is free; Seedance, Kling, Wan and LTX are not (see `fal-ai/GROK_FREE.md`) |
 | Seedance video | ByteDance apps (Dreamina / Jimeng / Dola) | Daily free credits as reported (Dreamina ~120/day) | Figures not officially published, free clips are **watermarked**, availability in Egypt unconfirmed — do not publish from them |
-| Kling video + lip-sync | fal.ai (pay-per-use) | One-time signup credit (amount not published officially; reports $5–$20, usually $10) | Everything paid after that. No permanent free tier |
+| Kling video + lip-sync | fal.ai (pay-per-use) | **No signup credit** (verified Dec 5, 2026) — balance $0.00; minimum top-up $10 | Everything paid. No permanent free tier |
 | Runway images | Runway (already connected) | 480 credits left on the Free plan — images only | Video is plan-gated |
 | Montage (cut/join/text/audio) | ffmpeg + MoviePy on your machine | Free forever, no keys | CPU processing time only |
 
@@ -193,14 +202,15 @@ subscriptions, no shared or leaked keys.
 
 | Tool | What it does | Cost |
 |---|---|---|
-| `video/generate_video.py` | Image-to-video / text-to-video via fal.ai (Kling 2.6 Pro default, 5 or 10 s, 9:16) — prints the price before running. Also supports Seedance 1.0 Pro and 2.5 (with `--fixed-camera` to lock the camera) | Kling: $0.07/s silent, $0.14/s with audio (5 s with audio = $0.70). Seedance 1.0 Pro: 720p/5s ≈ $0.32 |
+| `video/generate_video.py` | Image-to-video / text-to-video via fal.ai (Kling 2.6 Pro default, 5 or 10 s, 9:16) — prints the price before running. Also supports Seedance 1.0 Pro and 2.5 (with `--fixed-camera` to lock the camera) | Kling: $0.07/s silent, $0.14/s with audio (5 s with audio = $0.70). Seedance 1.0 Pro: 720p/5s ≈ $0.27 (live price $2.50/1M tokens) |
 | `gemini/VEO.md` | Note: Veo 3.1 API model IDs and prices, why there is no free tier, and where Veo is actually free (Flow / Vids / Shorts) | — |
 | `seedance/SEEDANCE.md` | Note: every free route for Seedance — verified fal.ai and the unverified ByteDance apps, plus the watermark warning | — |
+| `fal-ai/GROK_FREE.md` | Guide to the free daily video generation on fal.ai's website (Grok Imagine 1.5 Lite) — Scene 7 was made with it, free | Free (2 videos/day) |
 | `video/lipsync.py` | Lip-sync a video to an Arabic voiceover (LatentSync) | ~$0.20 per clip up to 40 s |
 | `video/LIPSYNC.md` | Talking-character route + photo-avatar alternatives | — |
 | `gemini/generate_image.py` | Nano Banana images with your free Gemini key | Free within quota; Pro is paid-only |
 | `montage/edit_video.py` | Cut, join with crossfade, Arabic captions (Pillow+raqm), audio mix, 1080×1920 export | Free |
-| `flow/FLOW.md` | Google Flow manual guide (50 credits/day) | Free |
+| `flow/FLOW.md` | Google Flow manual guide (50 credits/day per account, account rotation, model mix) | Free |
 | `requirements.txt` | `fal-client`, `google-genai`, `moviepy`, `pillow`, `requests` | — |
 
 ## Setup
@@ -241,14 +251,16 @@ used**, because:
 5. **No support, no reliability.**
 
 The legitimate path gives you almost the same for free: your own Gemini key
-(2 minutes, no card), Flow's 50 video credits a day, fal.ai's signup credit.
-All from your own accounts, under your control.
+(2 minutes, no card), Flow's 50 video credits a day per Google account, and
+fal.ai's 2 free videos a day on its website. All from your own accounts,
+under your control.
 
 ## Veo, Seedance, Gemini — free routes in detail (added 2026-12-05)
 
 Mohamed asked about these three tools specifically. The bottom line:
-**real free video lives in Flow only** — the Gemini API has no free video
-at all, and the real free Seedance is fal.ai's one-time signup credit.
+**real free video lives in two places: Flow (50 credits/day per account)
+and fal.ai's website (2 free videos/day with Grok Imagine)** — the Gemini
+API has no free video at all, and Seedance has no free route at all now.
 
 ### Veo — where is it actually free?
 
@@ -269,7 +281,7 @@ retired; the announced replacement is Gemini Omni. Details in `gemini/VEO.md`.
 
 | Route | Free? | Details |
 |---|---|---|
-| **fal.ai (signup credit)** | ✅ one-time | ~$10 on signup buys ~30 Seedance 1.0 Pro clips at 720p/5s ($0.32 each). Script: `video/generate_video.py --model seedance-1-pro`. No permanent free tier |
+| **fal.ai** | ❌ no free route | **Verified Dec 5, 2026: no signup credit** — a new account has $0.00 balance and no promo credit. The API refuses with 403 "Exhausted balance" without balance. Minimum top-up $10 by card. The website's daily free generations (2 videos/day) do not include Seedance — the only free image-to-video model is Grok Imagine (see `fal-ai/GROK_FREE.md`). Script: `video/generate_video.py --model seedance-1-pro` (needs paid balance, 720p/5s ≈ $0.27 at the live $2.50/1M-token price) |
 | **Dreamina** | ⚠️ reports only | ~120 free credits/day as reported; a 2.5 clip costs ~37 credits/sec, so one free day does not cover a full clip |
 | **Jimeng / Doubao** | ⚠️ reports only | Daily login credits (~80–100) or ~5 generations/day as reported — but **China-only**, and free clips are **watermarked** |
 | **Dola** | ⚠️ reports only | ByteDance's free global assistant app; ~one 10s clip/day as reported. Not available in the US, Canada or India |
@@ -283,6 +295,10 @@ Details in `seedance/SEEDANCE.md`.
 
 - **Free:** text (Gemini Flash: 15 req/min, 1,500/day) + Nano Banana
   images (quota shown in AI Studio; Pro is paid-only).
+- **Verified Dec 5, 2026:** a brand-new AI Studio project can get **0
+  free image quota via API** (429, limit 0) — so Nano Banana via API may
+  not work at all from a new project. Free alternatives: Runway (480
+  credits) or Nano Banana inside the Gemini app / AI Studio web UI.
 - **Not free:** any video generation via the API — neither Veo nor Gemini
   Omni (Google's official rate-limits page lists Free = "Not supported"
   for Omni Flash). Free video from Google lives in Flow, Vids and Shorts

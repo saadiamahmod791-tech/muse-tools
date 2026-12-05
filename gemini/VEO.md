@@ -56,7 +56,7 @@ https://ai.google.dev/gemini-api/docs/pricing before any paid use.
 
 | Route | Free allowance | Notes |
 |---|---|---|
-| **Google Flow** | 50 credits/day = ~5 Veo 3.1 Lite clips (8s, 720p) | Best free Veo. See `../flow/FLOW.md`. Fast/Quality retired 5 Dec 2026. Peak hours 2–5 PM UTC may block free users. |
+| **Google Flow** | 50 credits/day = ~5 Veo 3.1 Lite clips (8s, 720p) | Best free Veo. See `../flow/FLOW.md`. Fast, Quality and Omni 1.1 retire 7 Dec 2026 (per Flow's own UI). Peak hours 2–5 PM UTC may block free users. |
 | **Google Vids** | A few AI clips/month for personal accounts (10/month at the Apr 2026 announcement; a Dec 2026 check says 3/month) | Browser editor, not an API. Current versions are powered by Omni, not Veo — verify in the app. |
 | **YouTube Shorts** | Free Veo clips up to 10 s, in the YouTube app | Veo 3 Fast, in-app only. Not available in the EU area. |
 | **Gemini app** | **None — video is locked on free accounts** | "To use this feature with a personal account, you must have a Google AI plan" (Gemini Apps Help, Nov 2026). Tested with a free account 20 Nov 2026: Create video showed a lock. Video in the app now runs on Gemini Omni, not Veo, and needs a plan. |
